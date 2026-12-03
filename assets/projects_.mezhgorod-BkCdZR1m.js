@@ -1,0 +1,1 @@
+import{t as e}from"./CaseStudy-DdNJqlvj.js";import{n as t}from"./content-DhsXcbcW.js";import{t as n}from"./cases-CYvadQk_.js";import{d as r}from"./index-C0V9mSgu.js";var i=r(),a=()=>(0,i.jsx)(e,{project:t[0],screens:n.mezhgorod,lang:`en`});export{a as component};
